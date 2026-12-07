@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f0f2f5; }
+
+/* Header uses Flexbox */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #1f3a5f;
+  color: #fff;
+}
+header h2 { margin: 0; }
+nav a { color: #fff; margin-left: 15px; text-decoration: none; }
+
+/* Main uses Grid: article + sidebar */
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px 5%;
+}
+article, aside { padding: 20px; background-color: #fff; border-radius: 8px; }
+
+/* Title animation */
+.title { animation: slideUp 1s ease; }
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Three boxes with Flexbox */
+.boxes { display: flex; gap: 15px; }
+.mini { flex: 1; padding: 30px; background-color: #dfe9f3; text-align: center; border-radius: 8px; }
+
+footer { background-color: #1f3a5f; color: #fff; text-align: center; padding: 15px; }
+
+/* One column on mobile */
+@media (max-width: 700px) {
+  .layout { grid-template-columns: 1fr; }
+  .boxes { flex-direction: column; }
+}

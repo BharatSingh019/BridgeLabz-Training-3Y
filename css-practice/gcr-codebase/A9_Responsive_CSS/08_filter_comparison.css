@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header { text-align: center; padding: 20px; }
+
+/* Side by side on desktop */
+.compare { display: flex; gap: 20px; padding: 20px 5%; }
+figure { flex: 1; margin: 0; text-align: center; }
+img { width: 100%; border-radius: 8px; display: block; }
+figcaption { padding: 10px; }
+
+/* Filter on the right image, fades away on hover */
+.after { filter: brightness(0.6) contrast(1.4); transition: filter 0.6s ease; }
+.after:hover { filter: none; }
+
+/* Stack below 700px */
+@media (max-width: 700px) {
+  .compare { flex-direction: column; }
+}

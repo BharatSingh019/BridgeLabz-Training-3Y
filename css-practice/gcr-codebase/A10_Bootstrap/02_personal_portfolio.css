@@ -1,0 +1,7 @@
+/* Fixed size for the profile photo */
+.profile {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 4px solid #0d6efd;
+}

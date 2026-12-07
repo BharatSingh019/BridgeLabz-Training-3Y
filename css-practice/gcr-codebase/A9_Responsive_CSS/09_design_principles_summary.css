@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header { text-align: center; padding: 20px; }
+
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 10px 5% 30px; }
+
+.box {
+  padding: 25px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s;
+}
+code { display: block; margin-top: 10px; padding: 8px; background-color: #eee; border-radius: 4px; color: #c0392b; }
+
+/* Gradient and text color change on hover */
+.box:hover { background: linear-gradient(135deg, #1f3a5f, #3a6ea5); color: #fff; }
+.box:hover code { background-color: rgba(255, 255, 255, 0.2); color: #ffd54f; }
+
+/* One column on small screens */
+@media (max-width: 600px) {
+  .principles { grid-template-columns: 1fr; }
+}

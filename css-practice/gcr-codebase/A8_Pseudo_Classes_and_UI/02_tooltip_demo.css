@@ -1,0 +1,40 @@
+/* Center the examples */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #eef1f5;
+}
+.tooltips { display: flex; gap: 60px; flex-wrap: wrap; justify-content: center; }
+
+.tip {
+  position: relative;
+  padding: 10px 20px;
+  background-color: #1f3a5f;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Tooltip is hidden and placed above the element */
+.tip-text {
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  padding: 6px 10px;
+  background-color: #333;
+  color: #fff;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease-in-out;
+}
+
+/* Fade in on hover */
+.tip:hover .tip-text { opacity: 1; }

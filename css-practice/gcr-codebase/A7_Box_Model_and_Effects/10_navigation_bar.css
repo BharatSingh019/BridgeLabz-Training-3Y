@@ -1,0 +1,24 @@
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; }
+
+nav { display: flex; background-color: #1f3a5f; }
+nav a {
+  padding: 15px 25px;
+  color: #fff;
+  text-decoration: none;
+  border-right: 1px solid #3a6ea5;
+  transition: all 0.3s ease;
+}
+nav a:hover { background-color: #3a6ea5; }
+
+/* Active link */
+nav a.active { background-color: #ff6b00; }
+
+main { flex: 1; padding: 30px; text-align: center; }
+
+footer { background-color: #1f3a5f; color: #fff; text-align: center; padding: 15px; }
+
+/* Stack vertically on small screens */
+@media (max-width: 700px) {
+  nav { flex-direction: column; }
+  nav a { border-right: none; border-bottom: 1px solid #3a6ea5; }
+}

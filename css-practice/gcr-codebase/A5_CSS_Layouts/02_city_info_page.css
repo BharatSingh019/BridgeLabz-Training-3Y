@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, serif; color: #fff; }
+
+header {
+  background-color: #7a1f3d;
+  padding: 20px 5%;
+  text-align: center;
+}
+header h1 { margin: 0 0 10px; }
+nav a { color: #fff; margin: 0 12px; text-decoration: none; }
+
+/* Each section is full width with spacing and a border */
+main section {
+  padding: 80px 10%;
+  text-align: center;
+  border-bottom: 4px solid #fff;
+}
+
+/* Headings with different sizes and weights */
+.intro h2 { font-size: 3rem; font-weight: 900; }
+.history h2 { font-size: 2.4rem; font-weight: 700; }
+.food h2 { font-size: 2rem; font-weight: 400; }
+.places h2 { font-size: 2.6rem; font-weight: 600; }
+
+/* Linear gradient section */
+.intro { background: linear-gradient(to right, #ff9966, #ff5e62); }
+
+/* Parallax section (fixed background) */
+.history {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("https://picsum.photos/seed/jaipur1/1600/900") center / cover;
+  background-attachment: fixed;
+  min-height: 70vh;
+}
+
+/* Radial gradient section */
+.food { background: radial-gradient(circle, #ffd54f, #e65100); }
+
+/* Second parallax section */
+.places {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("https://picsum.photos/seed/jaipur2/1600/900") center / cover;
+  background-attachment: fixed;
+  min-height: 70vh;
+}
+
+footer { background-color: #7a1f3d; text-align: center; padding: 15px; }

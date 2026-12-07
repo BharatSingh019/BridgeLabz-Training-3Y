@@ -1,0 +1,33 @@
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header { text-align: center; padding: 20px; }
+main { max-width: 700px; margin: 0 auto; padding: 0 20px 30px; }
+section { margin-bottom: 20px; padding: 15px; background-color: #fff; border-radius: 8px; }
+
+/* Attribute selector: only text inputs */
+[type="text"] { border: 2px solid green; padding: 6px; }
+
+/* Attribute selector: links starting with https */
+[href^="https"] { color: green; font-weight: bold; }
+
+/* Pseudo-class: hover and focus */
+a:hover { color: red; }
+input:focus { background-color: #fffbcc; outline: none; }
+
+/* Pseudo-class: every even list item */
+li:nth-child(even) { background-color: #dfe9f3; }
+
+/* Child combinator: direct child only */
+.parent > p { color: #c0392b; }
+
+/* Adjacent sibling: span right after p */
+p + span { background-color: #ffe066; }
+
+/* General sibling: all spans after p */
+p ~ span { font-style: italic; }
+
+/* Descendant combinator */
+section h2 { color: #1f3a5f; }
+
+/* Pseudo-elements */
+.note::before { content: "\2605 "; color: orange; }
+.note::after { content: " (end)"; color: gray; }

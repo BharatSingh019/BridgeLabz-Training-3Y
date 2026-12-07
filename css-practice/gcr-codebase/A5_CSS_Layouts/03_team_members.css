@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #eef1f5; }
+header { text-align: center; padding: 30px 10px; }
+
+/* Three cards in one row */
+.team {
+  display: flex;
+  gap: 20px;
+  padding: 20px 5%;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  margin: 10px;
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.role { color: #666; font-weight: bold; }
+
+/* Highlighted card */
+.lead {
+  background-color: #fff3cd;
+  border: 3px dashed #e0a800;
+}
+
+/* One column on small screens */
+@media (max-width: 600px) {
+  .team { flex-direction: column; }
+}

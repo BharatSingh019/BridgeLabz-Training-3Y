@@ -1,0 +1,29 @@
+body { margin: 0; padding: 30px; font-family: Arial, sans-serif; background-color: #eef1f5; }
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Different outline styles with offset */
+.dotted { outline: 2px dotted #888; outline-offset: 3px; }
+.dashed { outline: 2px dashed #888; outline-offset: 5px; }
+.solid { outline: 2px solid #888; outline-offset: 2px; }
+
+/* Outline color changes on focus */
+input:focus, textarea:focus { outline-color: #ff6b00; }

@@ -1,0 +1,19 @@
+body { margin: 0; padding: 30px; background-color: #fdfbf5; font-family: Arial, sans-serif; }
+article { max-width: 650px; margin: 0 auto; }
+
+h1 { font-family: Georgia, serif; font-size: 2.5rem; font-weight: 700; letter-spacing: 2px; text-align: center; }
+
+p { line-height: 1.8; letter-spacing: 0.5px; text-align: justify; font-size: 1.1rem; }
+
+.intro { font-size: 1.3rem; font-weight: 300; }
+.serif { font-family: "Times New Roman", serif; font-weight: 600; }
+.mono { font-family: "Courier New", monospace; font-size: 1rem; }
+
+/* Big first letter and bold first line */
+p::first-letter { font-size: 2rem; color: #c0392b; }
+p::first-line { font-weight: bold; }
+
+/* Custom colors */
+mark { background-color: #a5d6a7; color: #1b5e20; padding: 0 4px; }
+strong { color: #c0392b; }
+em { color: #1f3a5f; }

@@ -1,0 +1,28 @@
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header { text-align: center; padding: 20px; }
+
+/* Boxes in a row */
+.boxes { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px 5%; }
+
+.box {
+  background-color: #fff;
+  text-align: center;
+  /* smooth border color change */
+  transition: border-color 0.4s;
+}
+
+/* Different border styles */
+.solid { border: 5px solid #1f3a5f; padding: 20px; }
+.dashed { border: 5px dashed #c0392b; padding: 20px; }
+.double { border: 8px double #27ae60; padding: 20px; }
+.groove { border: 8px groove #8e44ad; padding: 20px; }
+
+/* Rounded corners */
+.rounded { border: 4px solid #e67e22; border-radius: 30px; padding: 20px; }
+
+/* Different padding values */
+.small-pad { border: 3px solid #333; padding: 5px; }
+.big-pad { border: 3px solid #333; padding: 40px; }
+
+/* Hover changes border color */
+.box:hover { border-color: #ff0066; }

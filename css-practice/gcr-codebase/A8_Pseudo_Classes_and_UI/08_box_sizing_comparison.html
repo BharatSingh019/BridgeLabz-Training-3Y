@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Sizing Comparison</title>
+  <link rel="stylesheet" href="08_box_sizing_comparison.css">
+</head>
+<body>
+  <header>
+    <h1>Box-Sizing Comparison</h1>
+  </header>
+
+  <main>
+    <div class="boxes">
+      <div class="box content-box">
+        <h2>Default (content-box)</h2>
+        <p>Width 250px + padding 30px + border = bigger total width.</p>
+      </div>
+      <div class="box border-box">
+        <h2>border-box</h2>
+        <p>Width 250px includes padding and border, so total stays 250px.</p>
+      </div>
+    </div>
+    <p class="explain">With content-box, padding and border are added to the width. With border-box, they are included inside the width. This is why border-box makes layouts easier to control.</p>
+  </main>
+</body>
+</html>

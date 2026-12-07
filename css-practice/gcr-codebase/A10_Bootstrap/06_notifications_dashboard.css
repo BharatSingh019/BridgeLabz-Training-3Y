@@ -1,0 +1,5 @@
+/* Well style: bordered and padded box */
+.well {
+  border-left: 5px solid #0d6efd !important;
+}
+body { background-color: #eef1f5; }

@@ -1,0 +1,6 @@
+/* Hero background image with dark overlay */
+.hero {
+  min-height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url("https://picsum.photos/seed/startup/1600/900") center / cover;
+}

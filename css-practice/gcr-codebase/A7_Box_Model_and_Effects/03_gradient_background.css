@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #fff; }
+
+/* Fixed header and footer */
+header, footer {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background-color: #222;
+  text-align: center;
+  z-index: 5;
+}
+header { top: 0; }
+footer { bottom: 0; }
+header h2, footer p { margin: 0; }
+
+section {
+  min-height: 100vh;
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.linear { background: linear-gradient(135deg, #43cea2, #185a9d); }
+
+/* Fixed background gives a parallax-like effect */
+.radial {
+  background: radial-gradient(circle, #ffd54f, #d84315);
+  background-attachment: fixed;
+}

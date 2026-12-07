@@ -1,0 +1,27 @@
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header, footer { background-color: #1f3a5f; color: #fff; text-align: center; padding: 15px; }
+main { max-width: 700px; margin: 20px auto; padding: 0 20px; }
+
+/* Element selector: all paragraphs */
+p { margin: 10px 0; padding: 8px; }
+
+/* Class selector */
+.highlight { background-color: #ffe066; }
+
+/* ID selector */
+#special { background-color: #a5d6a7; font-weight: bold; }
+
+/* Descendant selector: li inside ul */
+ul li { color: #c0392b; }
+
+/* Child selector: only direct p children of .box */
+.box > p { border-left: 4px solid #1f3a5f; }
+
+/* Adjacent sibling: span right after p */
+p + span { display: block; color: green; }
+
+/* General sibling: all spans after p */
+p ~ span { margin: 5px 0; }
+
+/* Attribute selector: links starting with https */
+a[href^="https"] { color: purple; }

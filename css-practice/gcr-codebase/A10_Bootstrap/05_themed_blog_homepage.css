@@ -1,0 +1,22 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+/* Override Bootstrap theme variables */
+:root {
+  --bs-primary: #6f42c1;
+  --bs-primary-rgb: 111, 66, 193;
+  --bs-font-sans-serif: "Poppins", sans-serif;
+}
+
+/* Bootstrap buttons use their own variables, so set them too */
+.btn-primary {
+  --bs-btn-bg: #6f42c1;
+  --bs-btn-border-color: #6f42c1;
+  --bs-btn-hover-bg: #59359a;
+  --bs-btn-hover-border-color: #59359a;
+  --bs-btn-active-bg: #59359a;
+}
+
+body { background-color: #f6f2fb; }
+h1, h2, h4 { font-weight: 600; }
+.card { border: 2px solid var(--bs-primary); }

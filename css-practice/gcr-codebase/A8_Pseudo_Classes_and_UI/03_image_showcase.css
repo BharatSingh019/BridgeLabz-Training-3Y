@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f0f2f5; }
+header { text-align: center; padding: 20px; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 10px 5% 30px; }
+figure { margin: 0; }
+
+/* Box clips the zoomed image and holds the overlay */
+.img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+img { width: 100%; display: block; transition: transform 0.4s; }
+
+/* Dark overlay appears on hover */
+.img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.img-box:hover img { transform: scale(1.1); }
+.img-box:hover::after { opacity: 1; }
+
+figcaption { padding: 8px; text-align: center; }
+
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }

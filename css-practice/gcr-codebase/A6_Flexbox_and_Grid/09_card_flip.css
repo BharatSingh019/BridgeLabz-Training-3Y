@@ -1,0 +1,43 @@
+/* Center the card on the screen */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #dfe9f3;
+  font-family: Arial, sans-serif;
+}
+
+/* perspective gives the 3D look */
+.card { width: 280px; height: 320px; perspective: 1000px; }
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+.card:hover .card-inner { transform: rotateY(180deg); }
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  backface-visibility: hidden;
+}
+.front { background-color: #fff; }
+.front img { width: 100%; border-radius: 8px; }
+
+/* Back side is turned around */
+.back {
+  background-color: #1f3a5f;
+  color: #fff;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+}

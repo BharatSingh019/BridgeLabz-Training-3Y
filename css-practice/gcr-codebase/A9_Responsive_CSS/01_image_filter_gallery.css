@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f6f8; }
+header { text-align: center; padding: 20px; }
+
+/* Columns fit automatically */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 10px 5% 30px;
+}
+figure { margin: 0; text-align: center; }
+img { width: 100%; display: block; border-radius: 8px; transition: filter 0.5s ease; }
+figcaption { padding: 8px; }
+
+/* A different filter on each image */
+.blur img { filter: blur(4px); }
+.grayscale img { filter: grayscale(100%); }
+.sepia img { filter: sepia(100%); }
+.brightness img { filter: brightness(1.6); }
+.contrast img { filter: contrast(2); }
+.hue img { filter: hue-rotate(120deg); }
+
+/* Remove the filter on hover */
+figure:hover img { filter: none; }
+
+/* One column on small screens */
+@media (max-width: 600px) {
+  .gallery { grid-template-columns: 1fr; }
+}
