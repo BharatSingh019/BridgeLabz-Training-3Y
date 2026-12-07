@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Architecture Diagram</title>
+</head>
+<body>
+  <h1>Q10. Basic Web Architecture Flow</h1>
+  <pre>
+ +-----------+    HTTP Request     +-----------+     Query      +-----------+
+ |  CLIENT   | ------------------> |  SERVER   | -------------> | DATABASE  |
+ | (Browser) | <------------------ | (Backend) | <------------- |           |
+ +-----------+    HTTP Response    +-----------+      Data      +-----------+
+                                      |    ^
+                              Request |    | Response
+                                      v    |
+                                  +--------------+
+                                  | External API |
+                                  | (Payment,    |
+                                  |  Maps, etc.) |
+                                  +--------------+
+  </pre>
+  <ul>
+    <li>Client: shows the page to the user.</li>
+    <li>Server: handles requests and logic.</li>
+    <li>Database: stores data.</li>
+    <li>API: lets the server talk to other services.</li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Form</title>
+</head>
+<body>
+  <h1>Login</h1>
+  <form action="#" method="post">
+    <!-- A CSRF token is a secret value that proves the form was sent from our own site, which protects against fake requests from other sites -->
+    <input type="hidden" name="csrf_token" value="abc123xyz789">
+
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username"><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"><br><br>
+
+    <button type="submit">Login</button>
+  </form>
+</body>
+</html>

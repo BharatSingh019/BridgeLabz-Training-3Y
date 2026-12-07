@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form with Iframe</title>
+</head>
+<body>
+  <h1>Form</h1>
+  <form action="data:text/html,<p>Form successfully submitted.</p><!--" target="result_frame">
+    <input type="text" placeholder="Type something">
+    <button type="submit">Submit</button>
+  </form>
+  <br>
+  <iframe name="result_frame" title="Result" width="400" height="100"></iframe>
+</body>
+</html>
